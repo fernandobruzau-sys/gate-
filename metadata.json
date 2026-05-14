@@ -1,0 +1,8 @@
+{
+  "name": "Axios Lab: Gate & Dynamics Processor",
+  "description": "High-precision gate and compressor interface with interactive visualization and real-time audio processing diagnostic tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
